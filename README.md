@@ -20,6 +20,21 @@ In both simulations, the original trajectories led to overlap. After scaling, th
 
 The gap is measured between agent boundaries. A negative value means overlap. These results describe the two runs shown above.
 
+## Robotics & Mentoring · RoboCup RMRC
+
+**MakerLab Elite — Team Mentor | 2024–2026**
+
+I mentored four high school students preparing for the
+RoboCup Rescue Rapidly Manufactured Robot Challenge,
+guiding them through software development and robotics
+problems.
+
+I also recreated the competition courses in Webots so
+the team could test robot behaviour in simulation
+alongside physical testing.
+
+[Team Description Manual — RoboCup 2026 (PDF)](https://drive.google.com/file/d/12TDU5ZbUeWVWsbHJtmzGaUkbtrPap9pn/view?usp=sharing)
+
 ## Other projects
 
 - **Control** — I co-developed a [Webots lab on pendulum swing-up and stabilization](https://github.com/orion-3464/CartPoleControl) for NTUA’s Control Systems Design course.
