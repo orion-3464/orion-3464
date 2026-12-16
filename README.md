@@ -33,6 +33,13 @@ I also recreated the competition courses in Webots so
 the team could test robot behaviour in simulation
 alongside physical testing.
 
+<p align="center">
+  <img src="assets/rmrc-robot.jpg" width="18%" alt="MakerLab Elite robot on the wooden test course">
+  <img src="assets/rmrc-webots.png" width="77%" alt="Simulated robot on the Crossover Slope course in Webots">
+</p>
+
+*Left: MakerLab Elite robot (Fig. 41). Right: Crossover Slope in Webots (Fig. 40).*
+
 [Team Description Manual — RoboCup 2026 (PDF)](https://drive.google.com/file/d/12TDU5ZbUeWVWsbHJtmzGaUkbtrPap9pn/view?usp=sharing)
 
 ## Other projects
