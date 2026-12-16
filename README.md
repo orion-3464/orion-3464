@@ -1,0 +1,27 @@
+# Nikolaos Kordas
+
+I study Electrical and Computer Engineering at the **National Technical University of Athens (NTUA)**. I'm interested in how robots plan their motion and how feedback controllers keep them on track.
+
+## Diploma thesis · Multi-agent trajectory scaling
+
+How can a group of agents follow planned trajectories when those paths bring them too close together? In my ongoing thesis, I'm studying how spatial scaling changes both the clearance between agents and the distance they travel.
+
+| Ring pinch · 12 agents | Overtaking · 8 agents |
+|:---:|:---:|
+| ![Twelve agents moving through a ring pinch](assets/ring12_pinch.gif) | ![Eight agents overtaking one another](assets/overtaking_8.gif) |
+
+In both simulations, the original trajectories led to overlap. After scaling, the agents stayed apart, at the cost of longer paths.
+
+| Preliminary simulation results | Ring pinch | Overtaking |
+|---|---:|---:|
+| Minimum gap before scaling | −0.343 m | −0.360 m |
+| Minimum gap after scaling | +0.080 m | +0.069 m |
+| Increase in path length | 14.3% | 10.7% |
+
+The gap is measured between agent boundaries. A negative value means overlap. These results describe the two runs shown above.
+
+## Other projects
+
+- **Control** — I co-developed a [Webots lab on pendulum swing-up and stabilization](https://github.com/orion-3464/CartPoleControl) for NTUA’s Control Systems Design course.
+- **Robotics** — We used a [seven-joint arm in Gazebo](https://github.com/orion-3464/Dexterity-Arm) to study how a robot can adjust its posture while its tool follows a straight line.
+- **Systems programming** — I built a [PCL compiler in C++](https://github.com/orion-3464/PCL-compiler) that generates native executables using LLVM.
